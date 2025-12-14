@@ -57,7 +57,7 @@ export default function RootLayout({
             bg-gradient-to-br from-[#F47B20]/90 via-[#f5862e]/85 to-[#f79a4a]/80"
           >
             <div className="space-y-6">
-              <h1 className="text-2xl font-bold drop-shadow">Admin Panel</h1>
+              <h1 className="text-2xl font-bold drop-shadow">Gayati Restro</h1>
 
               <nav className="flex flex-col gap-2">
                 {[
