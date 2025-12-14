@@ -11,7 +11,7 @@ export default function LoginPage() {
   });
 
   const handleLogin = () => {
-    if (userData.userName === "admin" && userData.password === "admin") {
+    if (userData.userName.trim() === "admin" && userData.password === "Pass@324") {
       localStorage.setItem("token", "validUser");
       window.location.href = "/dashboard";
     }
